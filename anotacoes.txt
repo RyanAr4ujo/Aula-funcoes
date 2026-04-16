@@ -1,0 +1,11 @@
+
+git init
+git status
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/RyanAr4ujo/Aula-funcoes.git
+git push -u origin main
+
+repositorio locae = é sua máquina
+repositorio remoto = é na nuvem (GitHub)
